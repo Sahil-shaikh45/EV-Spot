@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .video-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            min-width: 100%;
+            min-height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .about-box {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgb(43 70 72 / 0%);
+            padding: 30px;
+            width: 500px;
+            border-radius: 17px;
+            text-align: center;
+            color: #fff;
+        }
+
+        
+        .about-box h2 {
+            margin-bottom: 15px;
+        }
+
+        .about-box p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #ddd;
+            margin-bottom: 15px;
+        }
+
+        .about-box a {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: #00b4d8;
+            font-weight: bold;
+        }
+
+        .about-box a:hover {
+            color: #90e0ef;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background Video -->
+    <video class="video-bg" autoplay muted loop>
+        <source src="ev.mp4" type="video/mp4">
+    </video>
+
+    <div class="container"></div>
+
+    <!-- About Us Content -->
+    <div class="about-box">
+    
+     <h2>About Us</h2>
+
+        <p>
+            EV-SPOT is a smart electric vehicle charging platform designed to make
+            EV charging simple, fast, and accessible for everyone.
+        </p>
+
+        <p>
+            Our mission is to support sustainable mobility by connecting drivers
+            with reliable charging stations anytime, anywhere.
+        </p>
+
+        <p>
+            We believe the future is electric — and we’re here to power it.
+        </p>
+
+        <a href="dashboard.html">Back to Home</a>
+    </div>
+
+</body>
+</html>

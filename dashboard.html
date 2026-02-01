@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ev-Spot</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar">
+    <div class="img_logo">
+        <img src="navlogo.jpg" alt="Logo">
+    </div>
+
+    <ul class="nav_list">
+        <li class="list_head">
+            <a href="dashboard.html" class="nav_btn">Home</a>
+        </li>
+        <li class="list_head">
+            <a href="product.html" class="nav_btn">Our Product</a>
+        </li>
+        <li class="list_head">
+            <a href="contact.html" class="nav_btn">Contact Us</a>
+        </li>
+        <li class="list_head">
+         <a href="about.html"class="nav_btn">About Us</a>
+        </li>
+        <!-- <li class="list_head"><h1>Home</h1></li> -->
+        <!-- <li class="list_head"><h1>Our Product</h1></li> -->
+        <!-- <li class="list_head"><h1>About Us</h1></li> -->
+       
+        <!-- <li class="list_head"><h1>Contact Us</h1></li> -->
+    </ul>
+
+    <div class="nav_right">
+        <input type="text" class="search_box" placeholder="Search">
+        <a href="login.html"class="login-btn">Login </a>
+    </div>
+</div>
+
+<!-- MAIN CONTAINER -->
+<div class="container">
+
+    <!-- LEFT SIDE PANEL -->
+    <div class="sidebar">
+        <!-- <input type="text" placeholder="Search Pune"> -->
+        <h4>QUICK ACCESS</h4>
+       
+        <div class="station">
+            <h4>Bijlify Charging Station</h4>
+            <a href="https://www.google.com/maps/dir/18.579456,73.7804288/Bijlify+Charging+Station,+Peshwe+Energy+Park,+9,+Sane+Guruji+Rasta,+Saras+Baug,+Municipal+Colony,+Pune,+Maharashtra+411030/@18.5264473,73.7264359,12z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3bc2c10003f47f79:0xb6a0f06449bcdb54!2m2!1d73.852111!2d18.502387?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D"class="Directions">Diection</a>
+        </div>
+        <div class="station">
+            <h4>Shell Recharge Charging Station</h4>
+            <a href="https://www.google.com/maps/dir/18.579456,73.7804288/Shell+Recharge,+Akshaynagar+Phase+II,+New+DP+Rd,+Vishal+Nagar,+Pimple+Nilakh,+Pimpri-Chinchwad,+Maharashtra+411027/@18.5693371,73.7760415,14z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3bc2b92031e9702f:0x548ad13817455f2e!2m2!1d73.7815!2d18.5858?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D"class="Directions">Diection</a>
+        </div>
+        <div class="station">
+            <h4>Ather Charging Station</h4>           
+            <a href="https://www.google.com/maps/dir/18.579456,73.7804288/Bijlify+Charging+Station,+Peshwe+Energy+Park,+9,+Sane+Guruji+Rasta,+Saras+Baug,+Municipal+Colony,+Pune,+Maharashtra+411030/@18.5264473,73.7264359,12z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3bc2c10003f47f79:0xb6a0f06449bcdb54!2m2!1d73.852111!2d18.502387?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D"class="Directions">Diection</a>
+        </div>
+        <div class="station">
+            <h4>Bolt.Earth Charging Station</h4>           
+            <a href="https://www.google.com/maps/dir//Washville,+ground+floor,+Ather+Grid+Charging+Station,+Sapphire+Chambers,+Baner+Rd,+next+to+dominos+pizza,+Riviresa+Society,+Baner,+Pune,+Maharashtra+411069/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3bc2bed87ee06ed1:0xf8f88f715a4dca21?sa=X&ved=1t:57443&ictx=111"class="Directions">Diection</a>
+        </div>
+        <div class="station">
+            <h4>Mercedes-Benz Charging Station</h4>           
+            <a href="https://www.google.com/maps/dir//Mercedes-Benz,+Bhandari+Motors,+Mercedes+Benz,+Veerbhadra+Nagar+Rd,+Mahalunge,+Pune,+Maharashtra+411045/@18.5765766,73.7736973,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bc2beb438c75363:0xd126a8c17599ab89!2m2!1d73.7673437!2d18.5636862?entry=ttu&g_ep=EgoyMDI2MDEyOC4wIKXMDSoASAFQAw%3D%3D"class="Directions">Diection</a>
+        </div>
+        <div class="station">
+            <h4>Jio-bp pulse Charging Station</h4>           
+            <a href="https://www.google.com/maps?s=web&sca_esv=fce822f8d25e1daa&lqi=ChpldiBjaGFyZ2luZyBzdGF0aW9ucyBiYW5lckipneKQsr2AgAhaMhAAEAEQAhADGAEYAiIaZXYgY2hhcmdpbmcgc3RhdGlvbnMgYmFuZXIqCAgDEAAQARACkgEhZWxlY3RyaWNfdmVoaWNsZV9jaGFyZ2luZ19zdGF0aW9u&vet=12ahUKEwjHvt20lbWSAxXKcPUHHa9RJkw4FBDViQp6BAhFEAE..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KalOzH8Av8I7MZop9W1nG2lM&daddr=HR58%2B7H3,+Sadhu+Vasvani+Nagar,+Aundh,+Pune,+Maharashtra+411007"class="Directions">Diection</a>
+        </div>
+
+        <div class="station">
+            <h4>Bolt.Earth Charging Station-Baner</h4>
+            <a href="https://www.google.com/maps/dir//Survey+No.+45+Bolt.Earth,+New+Hinjewadi+Link+Road+Baner,+Pune,+Maharashtra+411045/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3bcb990026bfac37:0x3dfe0f05f3407690?sa=X&ved=1t:57443&ictx=111"class="Directions">Diection</a>
+        </div>
+
+         <div class="station">
+            <h4>eVVe India Charging Station</h4>
+            <a href="https://www.google.com/maps/dir//eVVe+India+Charging+Station,+Level+1,+The+POWER+House+-+AURUM+AVENUE+New+Balewadi-Baner,+Baner+-+Pashan+Link+Rd,+Baner+Gaon,+Baner,+Pune,+Maharashtra+411045/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3bc2bedf5d98ce15:0xfaa95dec7032bc22?sa=X&ved=1t:57443&ictx=111"class="Directions">Diection</a>
+        </div>
+
+         <div class="station">
+            <h4>Mahindra Public Chargers Charging Station</h4>
+            <a href="https://www.google.com/maps?s=web&sca_esv=fce822f8d25e1daa&lqi=CiFjaGFyZ2luZyBzdGF0aW9uIGluIGJhbGV3YWRpIHB1bmVaKyIhY2hhcmdpbmcgc3RhdGlvbiBpbiBiYWxld2FkaSBwdW5lKgYIAxAAEAGSASFlbGVjdHJpY192ZWhpY2xlX2NoYXJnaW5nX3N0YXRpb24&vet=12ahUKEwj9qa7HkbWSAxXUWHADHdw6PdkQ1YkKegQIRRAB..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KecLncwyucI7MYa0S3xxQfcw&daddr=HQ9J%2BQFH,+Shivneri+Park+Rd,+Balewadi+Phata,+Balwadkar+Nagar,+Baner,+Pune,+Maharashtra+411045"class="Directions">Diection</a>
+        </div>
+
+        <div class="station">
+            <h4>ABB Charging Station</h4>
+            <p>Electric vehicle charging station in Pimpri-Chinchwad, Maharashtra</p>
+            <a href="https://www.google.com/maps?s=web&sca_esv=fce822f8d25e1daa&lqi=CiFjaGFyZ2luZyBzdGF0aW9uIGluIGJhbGV3YWRpIHB1bmVIouvy4425gIAIWjUQABABGAAYARgEIiFjaGFyZ2luZyBzdGF0aW9uIGluIGJhbGV3YWRpIHB1bmUqBggDEAAQAZIBIWVsZWN0cmljX3ZlaGljbGVfY2hhcmdpbmdfc3RhdGlvbg&vet=12ahUKEwjP08P7kbWSAxV8SGcHHbxoIsA4FBDViQp6BAhCEAE..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KW9bdvuyucI7MdA_VskZ73j2&daddr=HQXJ%2BR88,+Park+Street,+Wakad,+Pimpri-Chinchwad,+Maharashtra+411017"class="Directions">Diection</a>
+        </div>
+
+         <div class="station">
+            <h4>GLIDA Charging Station</h4>
+            <p> Survey no 142, Hissa no 1+2/5, HQX3+JJQ MG Pune, Bengaluru - Mumbai Hwy, Mane Wasti, Kemse Vasti, Wakad, Pimpri-Chinchwad, Pune</p>
+            <a href="https://www.google.com/maps?s=web&sca_esv=fce822f8d25e1daa&lqi=CiFjaGFyZ2luZyBzdGF0aW9uIGluIGJhbGV3YWRpIHB1bmVI4PPV5-e1gIAIWjUQABABGAAYARgEIiFjaGFyZ2luZyBzdGF0aW9uIGluIGJhbGV3YWRpIHB1bmUqBggDEAAQAZIBIWVsZWN0cmljX3ZlaGljbGVfY2hhcmdpbmdfc3RhdGlvbg&vet=12ahUKEwjP08P7kbWSAxV8SGcHHbxoIsA4FBDViQp6BAg5EAE..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KYW3XgbjucI7MVvt7h4gzvvy&daddr=Survey+no+142,+Hissa+no+1%2B2/5,+HQX3%2BJJQ+MG+Pune,+Bengaluru+-+Mumbai+Hwy,+Mane+Wasti,+Kemse+Vasti,+Wakad,+Pimpri-Chinchwad,+Pune,+Maharashtra+411057"class="Directions">Diection</a>
+        </div>
+
+         <div class="station">
+            <h4>Statiq Charging Station</h4>
+            <p>Unnati Social Foundation, Jarvari Rd, opp. Pune, Society, Pimple Saudagar, Pimpri-Chinchwad</p>
+            <a href="https://www.google.com/maps?s=web&sca_esv=fce822f8d25e1daa&lqi=CiFjaGFyZ2luZyBzdGF0aW9uIGluIGJhbGV3YWRpIHB1bmVIqu-ZyqW9gIAIWjUQABABGAAYARgEIiFjaGFyZ2luZyBzdGF0aW9uIGluIGJhbGV3YWRpIHB1bmUqBggDEAAQAZIBIWVsZWN0cmljX3ZlaGljbGVfY2hhcmdpbmdfc3RhdGlvbg&vet=12ahUKEwjP08P7kbWSAxV8SGcHHbxoIsA4FBDViQp6BAg2EAE..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KWlm6WPguMI7MRTgovXfwoCC&daddr=Unnati+Social+Foundation,+Jarvari+Rd,+opp.+Pune,+Society,+Pimple+Saudagar,+Pimpri-Chinchwad,+Maharashtra+411027"class="Directions">Diection</a>
+        </div>
+
+         <div class="station">
+            <h4>EVRE Charging Station</h4>
+            <a href="https://www.google.com/maps?s=web&sca_esv=fce822f8d25e1daa&lqi=Ch9jaGFyZ2luZyBzdGF0aW9uIGluIHNhbmd2aSBwdW5lWikiH2NoYXJnaW5nIHN0YXRpb24gaW4gc2FuZ3ZpIHB1bmUqBggDEAAQAZIBIWVsZWN0cmljX3ZlaGljbGVfY2hhcmdpbmdfc3RhdGlvbg&vet=12ahUKEwi-gZKZk7WSAxUuT2cHHZ8pLGg4FBDViQp6BAhCEAE..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KY8mF84aucI7MYji_X58OZs9&daddr=JQ3P%2BG39,+Nakhate+Vasti,+Baderaj+Colony,+Rahatani,+Pune,+Pimpri-Chinchwad,+Maharashtra+411017"class="Directions">Diection</a>
+        </div>
+
+         <div class="station">
+            <h4>Bharat Fast Charge</h4>
+            <a href="https://www.google.com/maps?s=web&sca_esv=fce822f8d25e1daa&lqi=CitjaGFyZ2luZyBzdGF0aW9uIGluIHB1bmUgYmhhcmF0IGZhc3QgY2hhcmdlSNaantultoCACFo5EAAQARgDGAQYBRgGIitjaGFyZ2luZyBzdGF0aW9uIGluIHB1bmUgYmhhcmF0IGZhc3QgY2hhcmdlkgEhZWxlY3RyaWNfdmVoaWNsZV9jaGFyZ2luZ19zdGF0aW9u&vet=12ahUKEwjpoL7llrWSAxVxiK8BHUlwF4gQ1YkKegQINBAB..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KTmHvXO1ucI7MZihi2jm0P81&daddr=Shop+A1,+siddhi+park,+2,+Shirode+Rd,+New+Sangavi,+Pune,+Maharashtra+411061"class="Directions">Diection</a>
+        </div>
+<div class="station">
+    <h4>OLA Hypercharger</h4>
+    <p>Shankar Sheth Road, Swargate, Pune, Maharashtra 411037</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=OLA+Hypercharger+Swargate+Pune" class="Directions">
+        Directions
+    </a>
+</div>
+    </div>
+
+    <!-- RIGHT SIDE MAP -->
+    <div id="map">
+        <iframe 
+            src="https://www.google.com/maps?q=EV%20charging%20station%20near%20Balewadi%20Pune&output=embed"
+            allowfullscreen
+            loading="lazy"
+            style="border:0;">
+        </iframe>
+    </div>
+
+</div>
+
+</body>
+</html>

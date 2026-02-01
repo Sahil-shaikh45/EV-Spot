@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .video-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            min-width: 100%;
+            min-height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .signup-box {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: transparent;
+            padding: 25px;
+            width: 420px;
+            border-radius: 17px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .company-name {
+            font-size: 26px;
+            font-weight: bold;
+            color: #90e0ef;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-size: 13px;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .signup-box h2 {
+            margin-bottom: 20px;
+        }
+
+        .signup-box input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            outline: none;
+            border-radius: 5px;
+        }
+
+        .signup-box button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: #00b4d8;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .signup-box button:hover {
+            background: #0096c7;
+        }
+
+        .signup-box p {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .signup-box a {
+            color: #90e0ef;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <video class="video-bg" autoplay muted loop>
+        <source src="ev.mp4" type="video/mp4">
+    </video>
+
+    <div class="container"></div>
+    <div class="signup-box">
+        <div class="company-name">EV-SPOT</div>
+        <div class="tagline">Plug & Go</div>
+
+        <h2>Sign Up</h2>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button>Create Account</button>
+
+        <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+
+</body>
+</html>

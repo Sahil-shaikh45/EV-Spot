@@ -1,0 +1,149 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* NAVBAR */
+#navbar {
+    height: 70px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.img_logo img {
+    width: 70px;
+}
+
+.nav_list {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.list_head h1 {
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.list_head h1:hover {
+    border-bottom: 2px solid white;
+}
+
+.nav_right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search_box {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+.login-btn{
+    text-decoration: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+    display: inline-block;
+}
+.nav_btn{
+    text-decoration: none; 
+    color: #ffffff; 
+    padding: 10px 20px; 
+    font-family: fantasy;
+    font-size: 16px; 
+    display: inline-block; 
+    cursor: pointer; 
+}
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    height: calc(100vh - 70px); /* 🔥 IMPORTANT */
+}
+
+/* LEFT PANEL */
+.sidebar {
+    width: 30%;
+    background: #ffffff;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+/* SEARCH */
+.sidebar input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* STATION CARD */
+.station {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.station h4 {
+    margin-bottom: 5px;
+}
+
+.station p {
+    font-size: 14px;
+    color: #555;
+}
+
+.station button {
+    margin-top: 8px;
+    padding: 6px 12px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.Directions{
+    text-decoration: none;
+    padding: 13px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: red;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* MAP */
+#map {
+    width: 70%;
+    height: 100%;
+}
+
+#map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
